@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dearest Yoj</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:40px;
+
+    background:
+    radial-gradient(
+    circle at center,
+    #6d071a 0%,
+    #4a0412 45%,
+    #2b0008 100%);
+
+    font-family:
+    "Brush Script MT",
+    "Lucida Handwriting",
+    cursive;
+}
+
+/* Vintage Overlay */
+
+body::before{
+
+    content:"";
+
+    position:fixed;
+
+    inset:0;
+
+    background:
+    repeating-linear-gradient(
+    45deg,
+    rgba(212,175,55,.03),
+    rgba(212,175,55,.03) 3px,
+    transparent 3px,
+    transparent 20px);
+
+    pointer-events:none;
+}
+
+/* Container */
+
+.container{
+
+    width:100%;
+
+    max-width:1000px;
+
+    text-align:center;
+}
+
+/* Buttons */
+
+button{
+
+    padding:15px 35px;
+
+    background:#7a0019;
+
+    color:#f8f1e5;
+
+    border:2px solid #d4af37;
+
+    font-size:24px;
+
+    font-family:
+    "Brush Script MT",
+    "Lucida Handwriting",
+    cursive;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+button:hover{
+
+    background:#8e102d;
+
+    transform:translateY(-3px);
+}
+
+/* Letter */
+
+.letter{
+
+    display:none;
+
+    max-width:900px;
+
+    margin:20px auto;
+
+    background:#f5ecd9;
+
+    padding:60px;
+
+    border:12px solid #c9a86a;
+
+    box-shadow:
+    0 0 0 3px #8b6f3d,
+    0 15px 40px rgba(0,0,0,.4);
+
+    position:relative;
+
+    text-align:left;
+}
+
+/* Decorative Inner Frame */
+
+.letter::after{
+
+    content:"";
+
+    position:absolute;
+
+    top:15px;
+    left:15px;
+    right:15px;
+    bottom:15px;
+
+    border:1px solid rgba(139,111,61,.5);
+
+    pointer-events:none;
+}
+
+/* Paper Texture */
+
+.letter::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+    repeating-linear-gradient(
+    transparent,
+    transparent 34px,
+    rgba(80,60,40,.025) 35px);
+
+    pointer-events:none;
+}
+
+
+/* Heading */
+
+h1{
+
+    text-align:center;
+
+    color:#5e0014;
+
+    font-size:5rem;
+
+    font-weight:normal;
+
+    margin-bottom:10px;
+}
+
+.divider{
+
+    width:220px;
+
+    height:2px;
+
+    background:#c9a86a;
+
+    margin:20px auto 35px;
+}
+
+/* Body Text */
+
+p{
+
+    color:#49382b;
+
+    line-height:1.8;
+
+    font-size:2rem;
+
+    margin-bottom:22px;
+}
+
+/* Signature */
+
+.signature{
+
+    margin-top:40px;
+
+    text-align:left;
+
+    color:#5e0014;
+
+    font-size:3rem;
+}
+
+/* Close Button */
+
+.close-container{
+    text-align:center;
+}
+
+.close-btn{
+    margin-top:30px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<button onclick="openLetter()">
+✉ Open Letter
+</button>
+
+<div class="letter" id="letter">
+
+
+
+<h1>Dearest Yoj</h1>
+
+<div class="divider"></div>
+
+<p>
+I still remember the time when we first met in June during our bridging program. We've known each other since high school even though we never really talked until our college days. Meeting you was one of the most unexpected and wonderful things that happened in my life.
+</p>
+
+<p>
+You help me a lot, probably more than I can think of, especially during the times when I was mourning my past relationship. I just want to say thank you for always being there for me. I may have lost the person who I thought was the love of my life, but at least I got to have you as my friend.
+</p>
+
+<p>
+As we've grown closer over time, I got the privilege of seeing you grow and I'm so proud of you for being so strong yet still remaining gentle after all the hardships you've been through this year. I may not know it all, but even so, I want to say that I'm proud of you. Know that I will always be here just as you've always been there for me.
+</p>
+
+<p>
+As you start another year of your life, I hope you continue chasing your dreams, growing, believing in yourself, and having the audacity to pursue whatever people believe is impossible. There may be difficult times where you can't help but despair, but know that when winter comes, spring is also coming soon.
+</p>
+
+<p>
+You have always been so kind, intelligent, beautiful, and worthy of respect. You deserve all the good things the world has to offer.
+</p>
+
+<p>
+Happy Birthday. I hope you learn to celebrate your progress even when it doesn't look impressive. I hope that losing what you thought you wanted was how you found what you truly deserve.
+</p>
+
+<div class="signature">
+XOXO,<br>
+Myrrh
+</div>
+
+<div class="close-container">
+<button class="close-btn" onclick="closeLetter()">
+Close Letter
+</button>
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function openLetter(){
+    document.getElementById("letter").style.display="block";
+}
+
+function closeLetter(){
+    document.getElementById("letter").style.display="none";
+}
+
+</script>
+
+</body>
+</html>
